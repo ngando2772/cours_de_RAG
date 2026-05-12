@@ -1,0 +1,27 @@
+# Python (fichiers compilés)
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+
+# Environnements virtuels (très important)
+.venv/
+venv/
+env/
+ENV/
+
+# FastAPI / Configuration
+.env
+.python-version
+
+# Distribution / Packets
+build/
+dist/
+*.egg-info/
+
+# Dossiers d'IDE (si vous utilisez VS Code ou PyCharm)
+.vscode/
+.idea/
+
+# Dossiers de données (souvent lourds)
+data/

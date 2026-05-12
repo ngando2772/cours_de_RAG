@@ -1,0 +1,16 @@
+langchain
+langchain-openai # pour utiliser api d'openai
+langchain-community
+faiss-cpu
+pypdf
+sentence-transformers
+python-dotenv # pour appeler la cle api et lire le fichier .env
+ipykernel
+unstructured
+pymupdf
+docx2txt
+unstructured[docx,pdf,odt]
+pandas
+jq
+langchain_chroma
+langchain-huggingface

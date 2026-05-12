@@ -1,0 +1,23 @@
+[project]
+name = "rag-projets"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "docx2txt>=0.9",
+    "faiss-cpu>=1.13.2",
+    "ipykernel>=7.2.0",
+    "jq>=1.11.0",
+    "langchain>=1.2.15",
+    "langchain-chroma>=1.1.0",
+    "langchain-community>=0.4.1",
+    "langchain-huggingface>=1.2.2",
+    "langchain-openai>=1.1.12",
+    "pandas>=3.0.2",
+    "pymupdf>=1.27.2.2",
+    "pypdf>=6.9.2",
+    "python-dotenv>=1.2.2",
+    "sentence-transformers>=5.3.0",
+    "unstructured[docx,odt,pdf]>=0.22.16",
+]
